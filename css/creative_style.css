@@ -188,6 +188,24 @@ h1 {
     mix-blend-mode: screen;
 }
 
+/* --- A4 Rutenett (2 kolonner, 3 rader) --- */
+.a4-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    margin-top: 60px;
+    max-width: 900px;
+    margin: 60px auto 0;
+}
+
+.a4-item img {
+    width: 100%;
+    aspect-ratio: 1 / 1.414; /* Standard A4-format */
+    object-fit: cover;
+    display: block;
+    border-radius: 0;
+}
+
 
 /* ---- Animasjoner ---- */
 @keyframes ultraSmoothFade {
