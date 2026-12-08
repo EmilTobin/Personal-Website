@@ -158,7 +158,8 @@ h1 {
     display: grid;
     grid-template-columns: repeat(3, 1fr); 
     gap: 30px;                             
-    margin-top: 50px;
+    margin-top: 80px;
+    margin-left: 50px;
 }
 
 .portrait-item img {
@@ -192,9 +193,9 @@ h1 {
 .a4-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 40px;
+    gap: 90px;
     margin-top: 60px;
-    max-width: 900px;
+    max-width: 800px;
     margin: 60px auto 0;
 }
 
